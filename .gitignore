@@ -1,0 +1,16 @@
+# Byte compiled files
+__pycache__/
+*.pyc
+
+# Files created by programs while running
+06_file_handling/data.txt
+06_file_handling/students.csv
+06_file_handling/student.json
+06_file_handling/contacts.json
+06_file_handling/sample_folder/
+08_modules_and_libraries/sample_folder/
+10_data_visualization/*.png
+12_ai_ml_mini_projects/*.png
+
+# Virtual environment
+venv/

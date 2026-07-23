@@ -1,0 +1,6 @@
+# Program to add two numbers using a function
+def add(a, b):
+    return a + b
+
+result = add(5, 10)
+print("Sum =", result)
